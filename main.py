@@ -6,6 +6,17 @@ Escalation is the whole gag: patch to config to migration to rewrite, each step 
 """
 import os
 
+# Why this status update is built the way it is:
+# - It is dated day three, so the quick fix has already
+#   outlived its name before the sentence even starts.
+# - Each clause escalates one trapdoor deeper: patch,
+#   then config, then migration, then full rewrite.
+# - Giving the migration opinions personifies the exact
+#   moment a codebase starts fighting back.
+# - The snack request converts a dry status post into
+#   a distress flare the whole team can rally behind.
+# - Short clauses keep the rhythm of bad news arriving
+#   one surprise at a time.
 LINE = "Day 3 of the 'quick fix': the one-line patch needed a new config, the config needed a migration, and the migration has opinions. We are now rewriting the module. Send snacks."
 # Gate from the competition rules: entry.txt, 1-280 characters, UTF-8.
 GATE = 280
