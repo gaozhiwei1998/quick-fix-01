@@ -7,7 +7,7 @@ Escalation is the whole gag: patch to config to migration to rewrite, each step 
 import os
 
 LINE = "Day 3 of the 'quick fix': the one-line patch needed a new config, the config needed a migration, and the migration has opinions. We are now rewriting the module. Send snacks."
-# Gate from the competition rules: entry.txt, 1-280 characters.
+# Gate from the competition rules: entry.txt, 1-280 characters, UTF-8.
 GATE = 280
 
 
